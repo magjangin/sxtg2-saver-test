@@ -81,3 +81,8 @@ dotnet build "sxtg2 saver test\sxtg2 saver test.csproj" -c Release
 2. 타이틀 진입, 곡 선택 화면(곡 목록 전부 노출, 프리뷰/BGM), 인벤토리 열고 닫기(ESC 먹통 재발 없는지), 즐겨찾기 저장/불러오기.
 3. 확인되면 이 문서의 **미확인** 항목(`GetRemoteVersion`=207 기준, 곡 목록 Prefix 대체 사유, 원본 게임 날짜)을 실제 내용으로 바꾸고 `CHANGELOG.md`의 "인게임 검증 안 됨" 문구를 제거, 릴리즈의 pre-release 표시를 해제한다.
 4. 게임을 갱신한 경우 로그의 `[Env] 게임 어셈블리가 이전 실행과 다릅니다` 경고와 SKIP/FAIL 항목부터 본다.
+
+## GitHub 릴리스 배포 규칙
+
+- **GitHub 릴리스에 배포할 때는 빌드된 `.dll` 파일 자체를 릴리스 에셋으로 올린다.** zip으로 묶어 올리지 않는다.
+- 여러 DLL이 필요하면 각 `.dll`을 개별 에셋으로 첨부한다. (2026-12-01 사용자 지시)
